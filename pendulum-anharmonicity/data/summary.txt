@@ -1,0 +1,38 @@
+== One pendulum (L = 1 m, g = 9.81 m/s^2, T0 = 2.0061 s)
+     10 deg  T/T0 = 1.002   RK4 vs exact: 8.0e-13   a3/a1 = 0.0159%
+     30 deg  T/T0 = 1.017   RK4 vs exact: 7.9e-13   a3/a1 = 0.145%
+     60 deg  T/T0 = 1.073   RK4 vs exact: 7.1e-13   a3/a1 = 0.61%
+     90 deg  T/T0 = 1.180   RK4 vs exact: 7.5e-13   a3/a1 = 1.5%
+    120 deg  T/T0 = 1.373   RK4 vs exact: 1.3e-12   a3/a1 = 3.1%
+    160 deg  T/T0 = 2.008   RK4 vs exact: 8.7e-12   a3/a1 = 8.24%
+    179 deg  T/T0 = 3.901   RK4 vs exact: 1.6e-10   a3/a1 = 19.8%
+  worst RK4 period error (2000 steps/period): 1.6e-10
+  FFT vs exact Fourier series, a3/a1: worst relative difference 4.7e-09
+  measuring g with a 20 deg swing and T0 = 2 pi sqrt(L/g): 9.66 m/s^2
+  RK4 convergence at 90 deg, error ratio per halving: 16.4, 16.4, 16.2, 16.1, 16.1
+  Euler, 1000 steps per T0, after 10 T0: energy +27%
+  RK4, 100 steps per T0, after 100 T0: energy -0.0005%
+
+== Two coupled pendulums, kappa = 0.05 w0^2   (theory: t_swap = pi/(w2-w1) = 20.55 s)
+  start 5 deg: max share reaching pendulum 2 = 99.94% at t = 20.57 s
+  total energy drift over 90 s: 1.4e-12
+  start  75 deg: max share reaching pendulum 2 = 99.9%
+  start  80 deg: max share reaching pendulum 2 = 30.1%
+  start  90 deg: max share reaching pendulum 2 = 17.5%
+  start 120 deg: max share reaching pendulum 2 = 6.9%
+  threshold theta_c = 75.9 deg   simple estimate sqrt(32(w2-w1)/w0) = 71.6 deg (5.6% off)
+  start 5.0 deg: swap time (first full transfer) = 20.6 s
+  start 75.0 deg: swap time (first full transfer) = 36.0 s
+  start 75.5 deg: swap time (first full transfer) = 41.3 s
+  start 75.7 deg: swap time (first full transfer) = 45.6 s
+  start 75.75 deg: swap time (first full transfer) = 47.7 s
+  kappa = 0.0050 w0^2: simulated   23.0 deg, estimate   22.9 deg, off by 0.5%
+  kappa = 0.0075 w0^2: simulated   28.3 deg, estimate   28.0 deg, off by 0.8%
+  kappa = 0.0100 w0^2: simulated   32.7 deg, estimate   32.3 deg, off by 1.1%
+  kappa = 0.0150 w0^2: simulated   40.2 deg, estimate   39.5 deg, off by 1.7%
+  kappa = 0.0200 w0^2: simulated   46.6 deg, estimate   45.6 deg, off by 2.2%
+  kappa = 0.0250 w0^2: simulated   52.4 deg, estimate   50.9 deg, off by 2.8%
+  kappa = 0.0350 w0^2: simulated   62.6 deg, estimate   60.1 deg, off by 3.9%
+  kappa = 0.0500 w0^2: simulated   75.9 deg, estimate   71.6 deg, off by 5.6%
+  kappa = 0.0700 w0^2: simulated   91.7 deg, estimate   84.3 deg, off by 8.1%
+  kappa = 0.1000 w0^2: simulated  113.8 deg, estimate  100.1 deg, off by 12.0%

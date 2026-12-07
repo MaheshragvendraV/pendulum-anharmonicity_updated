@@ -2,7 +2,7 @@
 
 **When does energy stop flowing between two coupled pendulums?** For small swings, two spring-coupled pendulums swap their energy back and forth completely. Release the first one above a critical angle and the energy stays *trapped* in it. This repo finds that threshold numerically, maps how it moves with coupling strength, and tests a simple formula that predicts it.
 
-Poster presented at **NUPC 2026, IISER Tirupati** (9–11 Dec 2026).
+Poster to be presented at **NUPC 2026, IISER Tirupati** (9–11 Dec 2026).
 
 ![Energy self-trapping: transfer collapses above a threshold, and the threshold vs coupling](pendulum-anharmonicity/figures/energy_trapping.png)
 
